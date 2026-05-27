@@ -1,0 +1,10 @@
+numba
+numpy
+opencv-python
+gradio
+matplotlib
+pillow
+torch
+torchvision
+cudf-cu12
+pandas
